@@ -41,8 +41,18 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Class1.cs" />
+    <Compile Include="OrderManager.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\PapaBobs.DTO\PapaBobs.DTO.csproj">
+      <Project>{8cb4cf03-5782-420b-be39-53913cc85467}</Project>
+      <Name>PapaBobs.DTO</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\PapaBobs.Persistence\PapaBobs.Persistence.csproj">
+      <Project>{37046927-7ced-4f9f-b050-83fad9180a55}</Project>
+      <Name>PapaBobs.Persistence</Name>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

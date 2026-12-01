@@ -10,7 +10,11 @@ using System.Threading.Tasks;
 // and this will refer to the other layers in the solution, which are: PapaBobs.Persistence and PapaBobs.DTO
 namespace PapaBobs.Domain
 {
-    public class Class1
+    public class OrderManager
     {
+        public static void CreateOrder(DTO.Order order) {
+            // call the repository to save the order to the database
+            Persistence.OrderRepository.CreateOrder(order);
+        }
     }
 }
