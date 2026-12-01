@@ -5,6 +5,12 @@ using System.Web;
 using System.Web.Security;
 using System.Web.SessionState;
 
+// also known as: PapaBobs.Presentation (Presentation Layer) or PapaBobs.Presentation
+// also known as: PapaBobs.Web (Web Layer) or PapaBobs.Web
+
+// We will add references to the other layers in this project so that we can use their functionality
+// and this will refer to the other layers in the solution, which are: PapaBobs.Domain and PapaBobs.DTO
+
 namespace PapaBobs.Web
 {
     public class Global : System.Web.HttpApplication
