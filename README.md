@@ -23,3 +23,5 @@ CREATE TABLE [dbo].[Orders] (
     PRIMARY KEY CLUSTERED ([OrderId] ASC)
 );
 ```
+
+## Update the database location in Web.config and other affected areas
