@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 // also known as: PapaBobs.Data (Data Access Layer) or PapaBobs.DAL
 
 // We will add references to the other layers in this project so that we can use their functionality
-// and this will refer to the other layers in the solution, which are: PapaBobs.DTO and 
+// and this will refer to the other layers in the solution, which are: PapaBobs.DTO and
 namespace PapaBobs.Persistence
 {
     public class OrderRepository
@@ -15,17 +15,17 @@ namespace PapaBobs.Persistence
         public static void CreateOrder(DTO.Order order) {
 
             // test data 
-            /*
-            order.Size = 1;
-            order.Crust = 0;
+            
+            order.Size = DTO.Enums.SizeType.Large;
+            order.Crust = DTO.Enums.CrustType.Thick;
             order.Pepperoni = true;
             order.Name = "John Doe";
             order.Address = "123 Main St";
             order.ZipCode = "12345";
             order.PhoneNumber = "555-1234";
-            order.PaymentType = 0;
+            order.PaymentType = DTO.Enums.PaymentType.CreditCard;
             order.TotalCost = 16.50m;
-            */
+            
 
             var db = new Persistence.PapaBobsDbEntities();
             var newOrder = new Persistence.Order
