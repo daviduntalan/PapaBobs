@@ -22,166 +22,184 @@ namespace PapaBobs.Web {
         protected global::System.Web.UI.HtmlControls.HtmlForm form1;
 
         /// <summary>
-        /// SizeLabel control.
+        /// sizeLabel control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Label SizeLabel;
+        protected global::System.Web.UI.WebControls.Label sizeLabel;
 
         /// <summary>
-        /// SizeTextBox control.
+        /// pizzaSizeDropDownList control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox SizeTextBox;
+        protected global::System.Web.UI.WebControls.DropDownList pizzaSizeDropDownList;
 
         /// <summary>
-        /// CrustLabel control.
+        /// crustLabel control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Label CrustLabel;
+        protected global::System.Web.UI.WebControls.Label crustLabel;
 
         /// <summary>
-        /// CrustTextBox control.
+        /// pizzaCrustDropDownList control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox CrustTextBox;
+        protected global::System.Web.UI.WebControls.DropDownList pizzaCrustDropDownList;
 
         /// <summary>
-        /// SausageCheckBox control.
+        /// sausageCheckBox control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.CheckBox SausageCheckBox;
+        protected global::System.Web.UI.WebControls.CheckBox sausageCheckBox;
 
         /// <summary>
-        /// PepperoniCheckBox control.
+        /// pepperoniCheckBox control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.CheckBox PepperoniCheckBox;
+        protected global::System.Web.UI.WebControls.CheckBox pepperoniCheckBox;
 
         /// <summary>
-        /// OnionsCheckBox control.
+        /// onionsCheckBox control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.CheckBox OnionsCheckBox;
+        protected global::System.Web.UI.WebControls.CheckBox onionsCheckBox;
 
         /// <summary>
-        /// GreenPeppersCheckBox control.
+        /// greenPeppersCheckBox control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.CheckBox GreenPeppersCheckBox;
+        protected global::System.Web.UI.WebControls.CheckBox greenPeppersCheckBox;
 
         /// <summary>
-        /// NameLabel control.
+        /// nameLabel control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Label NameLabel;
+        protected global::System.Web.UI.WebControls.Label nameLabel;
 
         /// <summary>
-        /// NameTextBox control.
+        /// nameTextBox control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox NameTextBox;
+        protected global::System.Web.UI.WebControls.TextBox nameTextBox;
 
         /// <summary>
-        /// AddressLabel control.
+        /// addressLabel control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Label AddressLabel;
+        protected global::System.Web.UI.WebControls.Label addressLabel;
 
         /// <summary>
-        /// AddressTextBox control.
+        /// addressTextBox control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox AddressTextBox;
+        protected global::System.Web.UI.WebControls.TextBox addressTextBox;
 
         /// <summary>
-        /// ZipCodeLabel control.
+        /// zipCodeLabel control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Label ZipCodeLabel;
+        protected global::System.Web.UI.WebControls.Label zipCodeLabel;
 
         /// <summary>
-        /// ZipCodeTextBox control.
+        /// zipCodeTextBox control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox ZipCodeTextBox;
+        protected global::System.Web.UI.WebControls.TextBox zipCodeTextBox;
 
         /// <summary>
-        /// PhoneNumberLabel control.
+        /// phoneNumberLabel control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Label PhoneNumberLabel;
+        protected global::System.Web.UI.WebControls.Label phoneNumberLabel;
 
         /// <summary>
-        /// PhoneNumberTextBox control.
+        /// phoneNumberTextBox control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox PhoneNumberTextBox;
+        protected global::System.Web.UI.WebControls.TextBox phoneNumberTextBox;
 
         /// <summary>
-        /// PaymentTypeLabel control.
+        /// cashRadioButton control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Label PaymentTypeLabel;
+        protected global::System.Web.UI.WebControls.RadioButton cashRadioButton;
 
         /// <summary>
-        /// PaymentTypeTextBox control.
+        /// creditCardRadioButton control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox PaymentTypeTextBox;
+        protected global::System.Web.UI.WebControls.RadioButton creditCardRadioButton;
+
+        /// <summary>
+        /// debitCardRadioButton control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.RadioButton debitCardRadioButton;
+
+        /// <summary>
+        /// totalCostLabel control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label totalCostLabel;
 
         /// <summary>
         /// btnPlaceOrder control.

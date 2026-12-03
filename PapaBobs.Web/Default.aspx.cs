@@ -16,18 +16,21 @@ namespace PapaBobs.Web {
             // Create a new order object and populate it with the values from the form
             DTO.OrderDTO orderDTO = new DTO.OrderDTO()
             {
-                OrderId      = Guid.NewGuid(),
-                Size         = (DTO.Enums.SizeType)Convert.ToInt32(SizeTextBox.Text),
-                Crust        = (DTO.Enums.CrustType)Convert.ToInt32(CrustTextBox.Text),
-                Sausage      = SausageCheckBox.Checked,
-                Pepperoni    = PepperoniCheckBox.Checked,
-                Onions       = OnionsCheckBox.Checked,
-                GreenPeppers = GreenPeppersCheckBox.Checked,
-                Name         = NameTextBox.Text,
-                Address      = AddressTextBox.Text,
-                ZipCode      = ZipCodeTextBox.Text,
-                PhoneNumber  = PhoneNumberTextBox.Text,
-                PaymentType  = (DTO.Enums.PaymentType)Convert.ToInt32(PaymentTypeTextBox.Text)
+                OrderId = Guid.NewGuid(),
+                Size = (DTO.Enums.SizeType)Convert.ToInt32(pizzaSizeDropDownList.SelectedValue),
+                Crust = (DTO.Enums.CrustType)Convert.ToInt32(pizzaCrustDropDownList.SelectedValue),
+                Sausage = sausageCheckBox.Checked,
+                Pepperoni = pepperoniCheckBox.Checked,
+                Onions = onionsCheckBox.Checked,
+                GreenPeppers = greenPeppersCheckBox.Checked,
+                Name = nameTextBox.Text,
+                Address = addressTextBox.Text,
+                ZipCode = zipCodeTextBox.Text,
+                PhoneNumber = phoneNumberTextBox.Text,
+                PaymentType = (DTO.Enums.PaymentType)Convert.ToInt32(
+                    creditCardRadioButton.Checked
+                    ? 0
+                    : 1)
             };
 
             Domain.OrderManager.CreateOrder(orderDTO);
