@@ -12,9 +12,9 @@ namespace PapaBobs.Domain
 {
     public class OrderManager
     {
-        public static void CreateOrder(DTO.Order order) {
-            // call the repository to save the order to the database
-            Persistence.OrderRepository.CreateOrder(order);
+        public static void CreateOrder(DTO.OrderDTO orderDTO) {
+            // call the repository to save the orderDTO to the database
+            Persistence.OrderRepository.CreateOrder(orderDTO);
         }
     }
 }

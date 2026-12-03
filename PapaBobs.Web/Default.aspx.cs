@@ -14,8 +14,9 @@ namespace PapaBobs.Web {
         protected void btnPlaceOrder_Click(object sender, EventArgs e) {
 
             // Create a new order object and populate it with the values from the form
-            DTO.Order newOrder = new DTO.Order
+            DTO.OrderDTO orderDTO = new DTO.OrderDTO()
             {
+                OrderId      = Guid.NewGuid(),
                 Size         = (DTO.Enums.SizeType)Convert.ToInt32(SizeTextBox.Text),
                 Crust        = (DTO.Enums.CrustType)Convert.ToInt32(CrustTextBox.Text),
                 Sausage      = SausageCheckBox.Checked,
@@ -29,7 +30,7 @@ namespace PapaBobs.Web {
                 PaymentType  = (DTO.Enums.PaymentType)Convert.ToInt32(PaymentTypeTextBox.Text)
             };
 
-            Domain.OrderManager.CreateOrder(newOrder);
+            Domain.OrderManager.CreateOrder(orderDTO);
         }
     }
 }

@@ -10,7 +10,7 @@ using System.Threading.Tasks;
 // and this will refer to the other layers in the solution, which are: PapaBobs.DTO and 
 namespace PapaBobs.DTO
 {
-    public class Order
+    public class OrderDTO
     {
         public Guid                 OrderId         { get; set; }
         public Enums.SizeType       Size            { get; set; }
@@ -19,12 +19,12 @@ namespace PapaBobs.DTO
         public bool                 Pepperoni       { get; set; }
         public bool                 Onions          { get; set; }
         public bool                 GreenPeppers    { get; set; }
-        public Enums.PaymentType    PaymentType     { get; set; }
         public decimal              TotalCost       { get; set; }
         public string               Name            { get; set; }
         public string               Address         { get; set; }
         public string               ZipCode         { get; set; }
         public string               PhoneNumber     { get; set; }
         public bool                 IsCompleted     { get; set; }
+        public Enums.PaymentType    PaymentType     { get; set; }
     }
 }

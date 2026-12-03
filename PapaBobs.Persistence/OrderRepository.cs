@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using PapaBobs.DTO;
 
 // also known as: PapaBobs.Data (Data Access Layer) or PapaBobs.DAL
 
@@ -12,42 +13,45 @@ namespace PapaBobs.Persistence
 {
     public class OrderRepository
     {
-        public static void CreateOrder(DTO.Order order) {
+        public static void CreateOrder(OrderDTO orderDTO) {
 
             // test data 
-            
-            order.Size = DTO.Enums.SizeType.Large;
-            order.Crust = DTO.Enums.CrustType.Thick;
-            order.Pepperoni = true;
-            order.Name = "John Doe";
-            order.Address = "123 Main St";
-            order.ZipCode = "12345";
-            order.PhoneNumber = "555-1234";
-            order.PaymentType = DTO.Enums.PaymentType.CreditCard;
-            order.TotalCost = 16.50m;
-            
+
+            /* orderDTO.Size = DTO.Enums.SizeType.Large;
+            orderDTO.Crust = DTO.Enums.CrustType.Thick;
+            orderDTO.Pepperoni = true;
+            orderDTO.Name = "John Doe";
+            orderDTO.Address = "123 Main St";
+            orderDTO.ZipCode = "12345";
+            orderDTO.PhoneNumber = "555-1234";
+            orderDTO.PaymentType = DTO.Enums.PaymentType.CreditCard;
+            orderDTO.TotalCost = 16.50m; */
+
 
             var db = new Persistence.PapaBobsDbEntities();
-            var newOrder = new Persistence.Order
-            {
-                OrderId      = Guid.NewGuid(),
-                Size         = order.Size,
-                Crust        = order.Crust,
-                Sausage      = order.Sausage,
-                Pepperoni    = order.Pepperoni,
-                Onions       = order.Onions,
-                GreenPeppers = order.GreenPeppers,
-                PaymentType  = order.PaymentType,
-                TotalCost    = order.TotalCost,
-                Name         = order.Name,
-                Address      = order.Address,
-                Zip          = order.ZipCode,
-                Phone        = order.PhoneNumber,
-                Completed    = order.IsCompleted
-            };
-
-            db.Orders.Add(newOrder);
+            Order order = convertToEntity(orderDTO);
+            db.Orders.Add(order);
             db.SaveChanges();
+        }
+
+        private static Order convertToEntity(OrderDTO orderDTO) {
+            
+            return new Persistence.Order {
+                OrderId = orderDTO.OrderId,
+                Size = orderDTO.Size,
+                Crust = orderDTO.Crust,
+                Sausage = orderDTO.Sausage,
+                Pepperoni = orderDTO.Pepperoni,
+                Onions = orderDTO.Onions,
+                GreenPeppers = orderDTO.GreenPeppers,
+                PaymentType = orderDTO.PaymentType,
+                TotalCost = orderDTO.TotalCost,
+                Name = orderDTO.Name,
+                Address = orderDTO.Address,
+                Zip = orderDTO.ZipCode,
+                Phone = orderDTO.PhoneNumber,
+                Completed = orderDTO.IsCompleted
+            };
         }
     }
 }
