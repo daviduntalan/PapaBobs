@@ -40,6 +40,15 @@ namespace PapaBobs.Web {
         protected global::System.Web.UI.WebControls.DropDownList pizzaSizeDropDownList;
 
         /// <summary>
+        /// errorPizzaSizeLabel control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label errorPizzaSizeLabel;
+
+        /// <summary>
         /// crustLabel control.
         /// </summary>
         /// <remarks>
@@ -56,6 +65,15 @@ namespace PapaBobs.Web {
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.DropDownList pizzaCrustDropDownList;
+
+        /// <summary>
+        /// errorCrustLabel control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label errorCrustLabel;
 
         /// <summary>
         /// sausageCheckBox control.
@@ -191,6 +209,15 @@ namespace PapaBobs.Web {
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.RadioButton debitCardRadioButton;
+
+        /// <summary>
+        /// errorPaymentTypeLabel control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label errorPaymentTypeLabel;
 
         /// <summary>
         /// totalCostLabel control.

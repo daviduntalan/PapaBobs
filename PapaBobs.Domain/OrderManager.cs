@@ -1,4 +1,5 @@
-﻿using System;
+﻿using PapaBobs.Persistence;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -13,6 +14,7 @@ namespace PapaBobs.Domain
     public class OrderManager
     {
         public static void CreateOrder(DTO.OrderDTO orderDTO) {
+            orderDTO.OrderId = Guid.NewGuid();
             // call the repository to save the orderDTO to the database
             Persistence.OrderRepository.CreateOrder(orderDTO);
         }
